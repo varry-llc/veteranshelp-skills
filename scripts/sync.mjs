@@ -74,14 +74,14 @@ const have = existsSync(join(PLUGIN, 'skills')) ? readdirSync(join(PLUGIN, 'skil
 const gone = have.filter((d) => !skills.some((s) => s.name === d));
 // One path can be taken down when VA changes its wording. Several at once is more likely a fault, so a person decides.
 if (gone.length > 1 && !process.argv.includes('--allow-removals')) fail(`would remove ${gone.length} skills: ${gone.join(', ')}`);
+const readme = readFileSync(join(PLUGIN, 'README.md'), 'utf8');
+if (!/<!-- skills:start -->[\s\S]*<!-- skills:end -->/.test(readme)) fail('README has no skills list markers');
 for (const s of skills) put(`skills/${s.name}/SKILL.md`, s.md);
 for (const d of gone) {
   changes.push(`skills/${d} (removed)`);
   if (!CHECK) rmSync(join(PLUGIN, 'skills', d), { recursive: true });
 }
-const readme = readFileSync(join(PLUGIN, 'README.md'), 'utf8');
 const list = `<!-- skills:start -->\n${skills.map((s) => `- ${s.title}`).join('\n')}\n<!-- skills:end -->`;
-if (!/<!-- skills:start -->[\s\S]*<!-- skills:end -->/.test(readme)) fail('README has no skills list markers');
 put('README.md', readme.replace(/<!-- skills:start -->[\s\S]*<!-- skills:end -->/, () => list));
 
 // 3. A changed plugin needs a higher version number, or people who installed it do not get the change.
