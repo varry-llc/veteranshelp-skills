@@ -1,7 +1,7 @@
 name: Sync skills with the connector
 on:
   schedule:
-    - cron: '23 * * * *'
+    - cron: '52 * * * *'
   workflow_dispatch:
     inputs:
       allow_removals:
