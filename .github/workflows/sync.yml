@@ -1,0 +1,39 @@
+name: Sync skills with the connector
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+  issues: write
+concurrency: sync
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: node scripts/sync.mjs
+      - name: Save changes
+        run: |
+          git add -A veteranshelp
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Sync skills with the VeteransHelp.org connector'
+          git push
+      # GitHub switches off scheduled jobs in a public repository after 60 days without activity. This resets that.
+      - name: Keep the schedule on
+        if: always()
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/sync.yml/enable"
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Report a failure
+        if: failure()
+        run: |
+          open=$(gh issue list --state open --search 'in:title "Skills sync failed"' --json number --jq length)
+          [ "$open" = 0 ] && gh issue create --title 'Skills sync failed' --body "The published skills were left as they were. Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" || true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}

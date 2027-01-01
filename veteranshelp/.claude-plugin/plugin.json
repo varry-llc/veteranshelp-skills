@@ -1,0 +1,18 @@
+{
+  "name": "veteranshelp",
+  "displayName": "VeteransHelp.org",
+  "version": "1.0.0",
+  "description": "Step-by-step self-help for U.S. Veterans and families: VA claims, exams, decisions, leaving the military and caregiving. Free and independent. Not the VA.",
+  "author": {
+    "name": "VeteransHelp.org",
+    "url": "https://veteranshelp.org",
+    "email": "support@veteranshelp.org"
+  },
+  "homepage": "https://veteranshelp.org/connector/",
+  "license": "CC-BY-ND-4.0",
+  "privacyPolicyUrl": "https://veteranshelp.org/privacy/",
+  "icon": "./.claude-plugin/icon.png",
+  "supportUrl": "https://veteranshelp.org/support/",
+  "documentationUrl": "https://veteranshelp.org/connector/",
+  "termsOfServiceUrl": "https://veteranshelp.org/terms/"
+}
