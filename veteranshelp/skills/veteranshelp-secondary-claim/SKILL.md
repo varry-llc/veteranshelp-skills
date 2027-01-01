@@ -1,6 +1,6 @@
 ---
 name: veteranshelp-secondary-claim
-description: Explains secondary claims and the evidence VA describes without assessing a medical link or deciding what evidence to submit.
+description: Explains secondary claims and the evidence VA describes without assessing a medical link or deciding what evidence to submit. Use when someone asks about claiming a new condition caused by or linked to a disability VA already recognizes as service-connected.
 ---
 
 # VA secondary claim helper

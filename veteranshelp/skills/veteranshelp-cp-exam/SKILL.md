@@ -1,6 +1,6 @@
 ---
 name: veteranshelp-cp-exam
-description: Explains VA claim exam logistics and public disability questionnaires without telling someone what to say at an exam or filling out a questionnaire.
+description: Explains VA claim exam logistics and public disability questionnaires without telling someone what to say at an exam or filling out a questionnaire. Use when someone asks about a VA claim exam (C&P exam), how to change the appointment, or a Disability Benefits Questionnaire (DBQ).
 ---
 
 # VA claim exam helper

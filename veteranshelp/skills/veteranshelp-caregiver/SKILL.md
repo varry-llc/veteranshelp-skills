@@ -1,6 +1,6 @@
 ---
 name: veteranshelp-caregiver
-description: Explains VA caregiver and family resources and helps prepare questions for the VA Caregiver Support Team without judging eligibility or filing an application.
+description: Explains VA caregiver and family resources and helps prepare questions for the VA Caregiver Support Team without judging eligibility or filing an application. Use when someone who cares for a Veteran asks what help VA offers caregivers and families, how to apply, or about respite care.
 ---
 
 # VA caregiver support helper

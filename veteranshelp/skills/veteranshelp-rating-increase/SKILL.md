@@ -1,6 +1,6 @@
 ---
 name: veteranshelp-rating-increase
-description: Explains increased claims and helps prepare general evidence and filing questions without deciding eligibility or predicting a rating.
+description: Explains increased claims and helps prepare general evidence and filing questions without deciding eligibility or predicting a rating. Use when someone with a VA disability rating says the condition has gotten worse, or asks how to request an increase.
 ---
 
 # VA rating increase helper

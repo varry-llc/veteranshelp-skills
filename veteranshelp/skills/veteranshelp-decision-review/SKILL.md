@@ -1,6 +1,6 @@
 ---
 name: veteranshelp-decision-review
-description: Explains VA disability decision review options and helps prepare questions for a VA-accredited representative without choosing a review or calculating a personal deadline.
+description: Explains VA disability decision review options and helps prepare questions for a VA-accredited representative without choosing a review or calculating a personal deadline. Use when VA denied a disability claim or the rating came back lower than expected, when someone wants to understand a VA disability claim decision, or when they ask about a Supplemental Claim, Higher-Level Review or Board Appeal.
 ---
 
 # VA decision review helper

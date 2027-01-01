@@ -1,6 +1,6 @@
 ---
 name: veteranshelp-transition
-description: Explains official VA resources for leaving military service and helps prepare questions without judging eligibility or filing a claim.
+description: Explains official VA resources for leaving military service and helps prepare questions without judging eligibility or filing a claim. Use when someone is leaving the military, or recently left, and asks about filing before discharge or the VA benefits to look at.
 ---
 
 # Leaving the military helper

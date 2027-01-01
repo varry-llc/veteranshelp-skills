@@ -1,6 +1,6 @@
 ---
 name: veteranshelp-first-claim
-description: Guides a U.S. Veteran, service member or family member through a first VA disability compensation claim, one step at a time, using official VA wording. It explains and organizes, for the person to act on themselves; it leaves judgments about a person’s own claim to a VA-accredited representative.
+description: Guides a U.S. Veteran, service member or family member through a first VA disability compensation claim, one step at a time, using official VA wording. It explains and organizes, for the person to act on themselves; it leaves judgments about a person’s own claim to a VA-accredited representative. Use when someone wants to file, or has just filed, their first VA disability claim, or has never filed a disability claim and asks how to start.
 ---
 
 # First VA disability claim helper
